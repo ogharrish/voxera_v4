@@ -1,0 +1,5 @@
+flask
+deep-translator
+indic-transliteration
+langdetect
+gunicorn
